@@ -1,0 +1,19 @@
+using System;
+
+
+<<<<<<< HEAD
+Console.WriteLine("Это одна версия файла");
+
+Console.WriteLine("Это одна версия файла");
+
+Console.WriteLine("Это одна версия файла");
+
+Console.WriteLine("Это одна версия файла");
+
+Console.WriteLine("Это одна версия файла");
+=======
+for (int i = 0; i <= 5; i++) 
+{
+Console.WriteLine ("Это вторая версия файла");
+}
+>>>>>>> evenNewerBranch
