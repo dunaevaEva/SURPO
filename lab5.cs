@@ -49,7 +49,7 @@ class Program ()
    {
        var example = new Example ();
 
-        example.Print("en");
+        example.Print(null);
         example.Print();
       
    }
