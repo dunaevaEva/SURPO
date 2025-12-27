@@ -1,15 +1,10 @@
 using System;
 
-class Example {
-
+class Example
+{
+    public string language;
     public void Print() {
-
-        string language;
-
-        void SayHelloRu()
-        {
-            Console.WriteLine("Привет");
-        }
+        
         void SayHelloEn()
         {
             Console.WriteLine("Hello");
@@ -22,13 +17,13 @@ class Example {
         switch (language)
         {
             case "en":
-                SayHelloEn();
+                Console.WriteLine("Hello");
                 break;
             case "ru":
-                SayHelloRu();
+                Console.WriteLine("Привет");
                 break;
             case "fr":
-                SayHelloFr();
+                Console.WriteLine("Salut");
                 break;
 
             default:
@@ -36,22 +31,20 @@ class Example {
                 break;
         }
          }
-
-public Example (string language) 
+public void Print (string language) 
 {
         this.language = language;
 }
 
 }
 
-
-
 public class Program () 
 {
-   public Main () 
+   public void Main () 
    {
+       var example = new Example ();
 
-        Example.Print("fr");
+        example.Print("fr");
       
    }
  }
