@@ -3,8 +3,13 @@ using System;
 class Example
 {
     public string language;
+    
     public void Print() {
         
+        void SayHelloRu()
+        {
+            Console.WriteLine("Привет");
+        }
         void SayHelloEn()
         {
             Console.WriteLine("Hello");
@@ -17,13 +22,13 @@ class Example
         switch (language)
         {
             case "en":
-                Console.WriteLine("Hello");
+                SayHelloEn();
                 break;
             case "ru":
-                Console.WriteLine("Привет");
+                SayHelloRu();
                 break;
             case "fr":
-                Console.WriteLine("Salut");
+                SayHelloFr();
                 break;
 
             default:
@@ -38,13 +43,14 @@ public void Print (string language)
 
 }
 
-public class Program () 
+class Program () 
 {
-   public void Main () 
+   static void Main (string[] args)
    {
        var example = new Example ();
 
-        example.Print("fr");
+        example.Print("en");
+        example.Print();
       
    }
  }
